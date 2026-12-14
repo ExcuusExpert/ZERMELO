@@ -20,9 +20,16 @@ p,li{color:var(--soft);max-width:38rem}
 header p{margin-top:1rem;font-size:1.3rem}
 a{color:var(--blauw)}
 li{margin:.5rem 0}
-.horloge{width:15rem;height:15rem;margin:auto;border-radius:50%;background:#000;color:#fff;border:.8rem solid #2b3040;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.3}
-.horloge b{font-size:3.6rem;color:var(--geel);line-height:1.1}
-footer{margin:3rem 0;font-size:1rem;color:var(--soft)}
+.horloge{width:17rem;height:17rem;margin:auto;border-radius:50%;background:#000;color:#fff;border:.8rem solid #2b3040;display:flex;flex-direction:column;justify-content:center;gap:.4rem;padding:0 1.4rem;line-height:1.15}
+.horloge>span{text-align:center}
+.les{display:flex;gap:.6rem;align-items:center}
+.les b{width:2.8rem;text-align:center;background:#55aaff;color:#000;border-radius:.4rem;padding:.35rem 0}
+.les .blok{background:var(--geel)}
+.les small{display:block;color:#aaa}
+.reclame{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center;margin-top:3rem;padding:1.5rem;border-radius:1rem;background:#14213d;color:#fff;text-decoration:none}
+.reclame img{height:3.5rem;width:auto;max-width:100%}
+.reclame span{flex:1 1 14rem}
+footer{margin:2rem 0;font-size:1rem;color:var(--soft)}
 </style>
 </head>
 <body>
@@ -30,11 +37,13 @@ footer{margin:3rem 0;font-size:1rem;color:var(--soft)}
 <header>
   <div>
     <h1>Waar heb ik nu les?</h1>
-    <p>Kijk op je pols. Deze Garmin-widget toont lokaal, vak en tijd uit je Zermelo-rooster.</p>
+    <p>Kijk op je pols. Deze Garmin-widget toont je lesuren, lokalen en blokuren uit je Zermelo-rooster.</p>
     <p>Binnenkort in de Connect IQ Store.</p>
   </div>
-  <div class="horloge" role="img" aria-label="Voorbeeld: straks wiskunde in lokaal B12, 10:15 tot 11:05">
-    <span>STRAKS</span><b>B12</b><span>wi</span><span>10:15 - 11:05</span>
+  <div class="horloge" role="img" aria-label="Voorbeeld: een blokuur wiskunde in B12 en daarna Engels in A04">
+    <span>Vandaag</span>
+    <div class="les"><b class="blok">1-2</b><div>B12 wi<small>08:30-10:10 blok</small></div></div>
+    <div class="les"><b>3</b><div>A04 en<small>10:30-11:20</small></div></div>
   </div>
 </header>
 
@@ -48,11 +57,16 @@ footer{margin:3rem 0;font-size:1rem;color:var(--soft)}
 
 <h2>Privacy</h2>
 <p>De widget haalt je rooster via je telefoon rechtstreeks bij Zermelo op. De maker ontvangt geen rooster, koppelcode of toegangstoken.</p>
-<p>Op je horloge bewaart de widget het toegangstoken en je eerstvolgende lessen. De schoolnaam en koppelcode staan in de app-instellingen, die via Garmin Connect lopen. Verwijder de widget om de gegevens van je horloge te wissen, en trek de koppeling in via Zermelo of je school als je je horloge kwijt bent.</p>
+<p>Op je horloge bewaart de widget het toegangstoken en je lessen van de komende week. De schoolnaam en koppelcode staan in de app-instellingen, die via Garmin Connect lopen. Verwijder de widget om de gegevens van je horloge te wissen, en trek de koppeling in via Zermelo of je school als je je horloge kwijt bent.</p>
 <p>Deze website plaatst geen cookies en gebruikt geen statistieken. De hosting (Cloudflare) en het lettertype (Google Fonts) verwerken daarbij wel je IP-adres.</p>
 
 <h2>Contact</h2>
-<p>Vragen of een fout gevonden? Mail <!-- TODO --> hessel@wielerschema.me.</p>
+<p>Vragen of een fout gevonden? Mail <a href="mailto:hessel@wielerschema.me">hessel@wielerschema.me</a>.</p>
+
+<a class="reclame" href="https://wielerschema.me">
+  <img src="https://wielerschema.me/logo-light.png" alt="Wielerschema">
+  <span><strong>Fiets je ook?</strong><br>Kijk eens op wielerschema.me →</span>
+</a>
 
 <footer>Een project van Wielerschema. Niet gemaakt of goedgekeurd door Zermelo, Garmin of een school.</footer>
 </main>
