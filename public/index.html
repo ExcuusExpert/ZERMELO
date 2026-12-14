@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesrooster voor Garmin | Wielerschema</title>
+<meta name="description" content="Zie op je Garmin in welk lokaal je les hebt. Onofficiële widget die werkt met Zermelo.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f6;--ink:#14213d;--soft:#4a5672;--blauw:#1d4ed8;--geel:#ffd23f;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#101728;--ink:#edf0f7;--soft:#aab3ca;--blauw:#8fb0ff;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:1.15rem/1.55 "Barlow Semi Condensed",system-ui,sans-serif;padding:0 1.25rem}
+main{max-width:52rem;margin:0 auto}
+header{display:flex;flex-wrap:wrap;gap:2.5rem;align-items:center;padding:3.5rem 0}
+header>div:first-child{flex:1 1 18rem}
+h1{font-size:clamp(2.6rem,8vw,4.2rem);line-height:1}
+h2{font-size:1.7rem;margin:2.5rem 0 .75rem}
+p,li{color:var(--soft);max-width:38rem}
+header p{margin-top:1rem;font-size:1.3rem}
+a{color:var(--blauw)}
+li{margin:.5rem 0}
+.horloge{width:15rem;height:15rem;margin:auto;border-radius:50%;background:#000;color:#fff;border:.8rem solid #2b3040;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.3}
+.horloge b{font-size:3.6rem;color:var(--geel);line-height:1.1}
+footer{margin:3rem 0;font-size:1rem;color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div>
+    <h1>Waar heb ik nu les?</h1>
+    <p>Kijk op je pols. Deze Garmin-widget toont lokaal, vak en tijd uit je Zermelo-rooster.</p>
+    <p>Binnenkort in de Connect IQ Store.</p>
+  </div>
+  <div class="horloge" role="img" aria-label="Voorbeeld: straks wiskunde in lokaal B12, 10:15 tot 11:05">
+    <span>STRAKS</span><b>B12</b><span>wi</span><span>10:15 - 11:05</span>
+  </div>
+</header>
+
+<h2>Instellen</h2>
+<ol>
+  <li>Installeer Lesrooster op je Garmin via de Connect IQ-app.</li>
+  <li>Log in op het Zermelo-portaal van je school en kies ‘Koppel externe applicatie’. Zie je die optie niet, vraag dan je school.</li>
+  <li>Open in de Connect IQ-app de instellingen van Lesrooster. Vul je schoolnaam in (het deel voor .zportal.nl) en de koppelcode.</li>
+  <li>Open de widget terwijl je telefoon verbonden is.</li>
+</ol>
+
+<h2>Privacy</h2>
+<p>De widget haalt je rooster via je telefoon rechtstreeks bij Zermelo op. De maker ontvangt geen rooster, koppelcode of toegangstoken.</p>
+<p>Op je horloge bewaart de widget het toegangstoken en je eerstvolgende lessen. De schoolnaam en koppelcode staan in de app-instellingen, die via Garmin Connect lopen. Verwijder de widget om de gegevens van je horloge te wissen, en trek de koppeling in via Zermelo of je school als je je horloge kwijt bent.</p>
+<p>Deze website plaatst geen cookies en gebruikt geen statistieken. De hosting (Cloudflare) en het lettertype (Google Fonts) verwerken daarbij wel je IP-adres.</p>
+
+<h2>Contact</h2>
+<p>Vragen of een fout gevonden? Mail <!-- TODO -->[jouw e-mailadres].</p>
+
+<footer>Een project van Wielerschema. Niet gemaakt of goedgekeurd door Zermelo, Garmin of een school.</footer>
+</main>
+</body>
+</html>
